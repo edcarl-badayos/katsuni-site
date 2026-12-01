@@ -1208,7 +1208,7 @@ header nav a[aria-current="page"]::after {
 /* Katsuni wallpaper and gentle hover feedback */
 body {
     background-color: var(--cream);
-    background-image: url("../assets/images/backgrounds/katsuni-japanese-wallpaper.webp");
+    background-image: url("../assets/images/backgrounds/katsuni-japanese-wallpaper.svg");
     background-position: center top;
     background-repeat: repeat-y;
     background-size: 100% auto;
@@ -1288,5 +1288,55 @@ body {
     .category-page-nav a,
     footer a {
         transition: none;
+    }
+}
+
+
+/* Smooth, restrained interactions */
+@media (hover: hover) and (prefers-reduced-motion: no-preference) {
+    header nav a,
+    header nav a::after,
+    .button,
+    .button-outline,
+    .button-secondary,
+    .category-list a,
+    .product-card,
+    .product-card > img,
+    .category-page-nav a,
+    footer a {
+        transition-duration: 0.32s;
+        transition-timing-function: cubic-bezier(0.22, 1, 0.36, 1);
+    }
+
+    .button:hover,
+    .button-outline:hover,
+    .button-secondary:hover {
+        transform: translateY(-2px);
+    }
+
+    .product-card:hover {
+        transform: translateY(-3px);
+    }
+
+    .product-card > img {
+        transition-duration: 0.4s;
+    }
+}
+
+/* Native cross-document fade where supported by the browser */
+@view-transition {
+    navigation: auto;
+}
+
+::view-transition-old(root),
+::view-transition-new(root) {
+    animation-duration: 0.38s;
+    animation-timing-function: cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+@media (prefers-reduced-motion: reduce) {
+    ::view-transition-old(root),
+    ::view-transition-new(root) {
+        animation-duration: 0.01ms;
     }
 }
