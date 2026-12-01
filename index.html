@@ -1,0 +1,193 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>KatsuNi | Good Food, Great Choices</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    
+
+    <header>
+        <input type="checkbox" id="meal-one-toggle" class="modal-toggle" aria-label="Toggle Torikatsu details" aria-controls="meal-one">
+        <input type="checkbox" id="meal-two-toggle" class="modal-toggle" aria-label="Toggle Menchikatsu details" aria-controls="meal-two">
+        <input type="checkbox" id="meal-three-toggle" class="modal-toggle" aria-label="Toggle Karaage details" aria-controls="meal-three">
+        <input type="checkbox" id="meal-four-toggle" class="modal-toggle" aria-label="Toggle Teriyaki details" aria-controls="meal-four">
+        <div class="header-container">
+            <a href="index.html" class="logo"><img src="assets/images/katsuni-logo.png" decoding="async" alt="KatsuNi"></a>
+            <nav>
+                <a href="index.html">Home</a>
+                <a href="menu.html">Menu</a>
+                <a href="about.html">About Us</a>
+                <a href="contact.html">Contact</a>
+                
+            </nav>
+        </div>
+        <div id="meal-one" class="modal">
+            <div class="modal-content">
+                <label for="meal-one-toggle" class="close-button" aria-label="Close Torikatsu details">×</label>
+                <img src="assets/images/TORIKATSU.jpg" loading="lazy" decoding="async" alt="Torikatsu">
+                <h2>TORIKATSU</h2>
+                <p>Crispy chicken fillet with white rice and tonkotsu sauce.</p>
+                <p class="price">Single: ₱99 | Double: ₱140</p>
+                <a href="https://www.facebook.com/" class="button" target="_blank" rel="noopener">Order Now</a>
+            </div>
+        </div>
+        <div id="meal-two" class="modal">
+            <div class="modal-content">
+                <label for="meal-two-toggle" class="close-button" aria-label="Close Menchikatsu details">×</label>
+                <img src="assets/images/MENCHIKATSU.jpg" loading="lazy" decoding="async" alt="Menchikatsu">
+                <h2>MENCHIKATSU</h2>
+                <p>Beef patties deep-fried on top of white rice and tonkotsu sauce.</p>
+                <p class="price">Single: ₱99 | Double: ₱140</p>
+                <a href="https://www.facebook.com/" class="button" target="_blank" rel="noopener">Order Now</a>
+            </div>
+        </div>
+        <div id="meal-three" class="modal">
+            <div class="modal-content">
+                <label for="meal-three-toggle" class="close-button" aria-label="Close Karaage details">×</label>
+                <img src="assets/images/KARAAGE.jpg" loading="lazy" decoding="async" alt="Karaage">
+                <h2>KARAAGE</h2>
+                <p>Crispy Japanese fried chicken pops with white rice.</p>
+                <p class="price">₱99</p>
+                <a href="https://www.facebook.com/" class="button" target="_blank" rel="noopener">Order Now</a>
+            </div>
+        </div>
+        <div id="meal-four" class="modal">
+            <div class="modal-content">
+                <label for="meal-four-toggle" class="close-button" aria-label="Close Teriyaki details">×</label>
+                <img src="assets/images/TERIYAKI.jpg" loading="lazy" decoding="async" alt="Teriyaki">
+                <h2>TERIYAKI</h2>
+                <p>Pan-grilled chicken thigh with sweet and savory teriyaki sauce.</p>
+                <p class="price">₱139</p>
+                <a href="https://www.facebook.com/" class="button" target="_blank" rel="noopener">Order Now</a>
+            </div>
+        </div>
+    </header>
+
+    <main>
+        <section class="hero">
+            <div class="hero-text">
+                <p class="small-heading">WELCOME TO KatsuNi</p>
+                <h1>Good Food,<br>Great Choices.</h1>
+                <p>Fresh comfort food inspired by Japanese flavors and everyday favorites.</p>
+                <div class="hero-actions">
+                    <a href="menu.html" class="button">View Menu</a>
+                    <a href="contact.html" class="button button-secondary">Order Now</a>
+                </div>
+            </div>
+            <div class="hero-image">
+                <div class="image-badge badge-top">
+                    <span>Fresh &amp; Fast</span>
+                    <strong>Made daily</strong>
+                </div>
+                <img src="assets/images/TORIKATSU.jpg" loading="eager" fetchpriority="high" decoding="async" alt="Katsuni Torikatsu meal">
+                <div class="image-badge badge-bottom">
+                    <span>Best Seller</span>
+                    <strong>Sulit Meal</strong>
+                </div>
+            </div>
+        </section>
+
+        <section class="section">
+            <div class="section-heading">
+                <p class="small-heading">FIND YOUR FAVORITE</p>
+                <h2>Explore Our Menu</h2>
+                <p>Choose a category and find something you'll enjoy.</p>
+            </div>
+
+            <div class="category-list">
+                <a href="categories/sulit-meals.html">Sulit Meals</a>
+                <a href="categories/overload.html">Overload Meals</a>
+                <a href="categories/snacks.html">Snacks</a>
+                <a href="categories/extras.html">Extras</a>
+                <a href="categories/drinks.html">Drinks</a>
+            </div>
+        </section>
+
+        <section class="section popular-section">
+            <div class="section-heading">
+                <p class="small-heading">CUSTOMER FAVORITES</p>
+                <h2>Popular Meals</h2>
+                <p>Check out some of the meals you can find at Katsuni.</p>
+            </div>
+
+            <div class="product-grid">
+                <article class="product-card">
+                    <img src="assets/images/TORIKATSU.jpg" loading="lazy" decoding="async" alt="Torikatsu">
+                    <div class="product-info">
+                        <h3>TORIKATSU</h3>
+                        <p class="price">Single: ₱99 | Double: ₱140</p>
+                        <label for="meal-one-toggle" class="button button-outline">View Details</label>
+                    </div>
+                </article>
+
+                <article class="product-card">
+                    <img src="assets/images/MENCHIKATSU.jpg" loading="lazy" decoding="async" alt="Menchikatsu">
+                    <div class="product-info">
+                        <h3>MENCHIKATSU</h3>
+                        <p class="price">Single: ₱99 | Double: ₱140</p>
+                        <label for="meal-two-toggle" class="button button-outline">View Details</label>
+                    </div>
+                </article>
+
+                <article class="product-card">
+                    <img src="assets/images/KARAAGE.jpg" loading="lazy" decoding="async" alt="Karaage">
+                    <div class="product-info">
+                        <h3>KARAAGE</h3>
+                        <p class="price">₱99</p>
+                        <label for="meal-three-toggle" class="button button-outline">View Details</label>
+                    </div>
+                </article>
+
+                <article class="product-card">
+                    <img src="assets/images/TERIYAKI.jpg" loading="lazy" decoding="async" alt="Teriyaki">
+                    <div class="product-info">
+                        <h3>TERIYAKI</h3>
+                        <p class="price">₱139</p>
+                        <label for="meal-four-toggle" class="button button-outline">View Details</label>
+                    </div>
+                </article>
+            </div>
+        </section>
+
+        <section class="about-preview">
+            <div class="about-preview-image">
+                <img src="assets/images/KATSUNI STORE.png" loading="lazy" decoding="async" alt="Katsuni storefront at night">
+            </div>
+            <div class="about-preview-text">
+                <p class="small-heading">GET TO KNOW US</p>
+                <h2>About Katsuni</h2>
+                <p>Katsuni is a local food business serving meals and snacks for customers looking for good food and great choices. Visit us and explore what we have to offer.</p>
+                <a href="about.html" class="button">Learn More</a>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <div class="footer-container">
+            <div>
+                <a href="index.html" class="footer-logo"><img src="assets/images/katsuni-logo.png" decoding="async" alt="KatsuNi"></a>
+                <p>Good Food, Great Choices.</p>
+            </div>
+            <div>
+                <h3>Quick Links</h3>
+                <a href="index.html">Home</a>
+                <a href="menu.html">Menu</a>
+                <a href="about.html">About Us</a>
+                <a href="contact.html">Contact</a>
+            </div>
+            <div>
+                <h3>Contact</h3>
+                <p>Phone: <a href="tel:+639677145834">0967 714 5834</a></p>
+                <p>Facebook: <a href="https://web.facebook.com/p/KatsuNi-61567755397071/?_rdc=1&amp;_rdr" target="_blank" rel="noopener">KatsuNi</a></p>
+                <p>Instagram: <a href="https://www.instagram.com/katsuni_24/" target="_blank" rel="noopener">KatsuNi</a></p>
+            </div>
+        </div>
+        <p class="copyright">© 2026 KATSUNI. All rights reserved.</p>
+    </footer>
+
+</body>
+</html>
+

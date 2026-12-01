@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>About Us | KATSUNI</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    
+    <header>
+        <input type="checkbox" id="location-toggle" class="location-modal-toggle" aria-label="Toggle Katsuni location dialog" aria-controls="location-modal">
+        <div class="header-container">
+            <a href="index.html" class="logo"><img src="assets/images/katsuni-logo.png" decoding="async" alt="KatsuNi"></a>
+            <nav><a href="index.html">Home</a><a href="menu.html">Menu</a><a href="about.html">About Us</a><a href="contact.html">Contact</a></nav>
+        </div>
+        <div id="location-modal" class="location-modal">
+            <label class="location-modal-backdrop" for="location-toggle" aria-label="Close location dialog"></label>
+            <section class="location-modal-dialog" role="dialog" aria-modal="true" aria-labelledby="location-modal-title" aria-describedby="location-modal-address">
+                <label class="location-modal-close" for="location-toggle" aria-label="Close location dialog">×</label>
+                <p class="small-heading">VISIT KATSUNI</p>
+                <h2 id="location-modal-title">Katsuni Location</h2>
+                <img class="location-map-preview" src="assets/images/katsuni-location-map.png" loading="lazy" decoding="async" alt="Map showing Katsuni near Datu Mampaalong Street and Moreno Street in Malaybalay City.">
+                <p id="location-modal-address" class="location-address">544H+FF5, Datu Mampaalong Street, Moreno St, Malaybalay City, Bukidnon</p>
+                <p>Use this address to find Katsuni in Google Maps.</p>
+                <a class="button" href="https://www.google.com/maps/dir/?api=1&amp;destination=544H%2BFF5%2C+Datu+Mampaalong+Street%2C+Moreno+St%2C+Malaybalay+City%2C+Bukidnon" target="_blank" rel="noopener">Get Directions</a>
+            </section>
+        </div>
+    </header>
+
+    <main class="page-main">
+        <section class="about-page">
+            <div class="about-preview-image">
+                <img src="assets/images/KATSUNI STORE.png" loading="eager" decoding="async" alt="Katsuni storefront at night">
+            </div>
+            <div class="about-preview-text">
+                <p class="small-heading">OUR STORY</p>
+                <h1>About Katsuni</h1>
+                <p>Katsuni is a local food business that offers meals and snacks for different customers. We want visitors to easily explore the menu, learn about the store, and find ways to order or contact us.</p>
+                <a href="menu.html" class="button">Explore Menu</a>
+            </div>
+        </section>
+
+        <section class="location-section about-location">
+            <div class="section-heading">
+                <p class="small-heading">OUR LOCATION</p>
+                <h2>Visit Katsuni</h2>
+            </div>
+            <div class="location-actions">
+                <label class="button" for="location-toggle">View Location Details</label>
+                <a class="button button-outline" href="https://www.google.com/maps/dir/?api=1&amp;destination=544H%2BFF5%2C+Datu+Mampaalong+Street%2C+Moreno+St%2C+Malaybalay+City%2C+Bukidnon" target="_blank" rel="noopener">Get Directions</a>
+            </div>
+            <p class="placeholder-note">Get directions to Katsuni with Google Maps.</p>
+        </section>
+    </main>
+
+    
+
+    <footer>
+        <div class="footer-container">
+            <div><a href="index.html" class="footer-logo"><img src="assets/images/katsuni-logo.png" decoding="async" alt="KatsuNi"></a><p>Good Food, Great Choices.</p></div>
+            <div><h3>Quick Links</h3><a href="index.html">Home</a><a href="menu.html">Menu</a><a href="contact.html">Contact</a></div>
+            <div><h3>Contact</h3><p>Phone: <a href="tel:+639677145834">0967 714 5834</a></p><p>Facebook: <a href="https://web.facebook.com/p/KatsuNi-61567755397071/?_rdc=1&amp;_rdr" target="_blank" rel="noopener">KatsuNi</a></p></div>
+        </div>
+        <p class="copyright">© 2026 KATSUNI. All rights reserved.</p>
+    </footer>
+</body>
+</html>
+
