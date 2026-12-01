@@ -1,4 +1,6 @@
 
+/* 1. Basic page styles */
+
 * {
     box-sizing: border-box;
     margin: 0;
@@ -56,6 +58,8 @@ img {
     display: block;
     max-width: 100%;
 }
+
+/* 2. Header and navigation */
 
 header {
     position: sticky;
@@ -142,6 +146,8 @@ header nav a:focus-visible,
     outline-offset: 4px;
 }
 
+/* 3. Shared buttons */
+
 .button {
     display: inline-flex;
     align-items: center;
@@ -190,6 +196,8 @@ header nav a:focus-visible,
 .button-secondary:hover {
     background-color: rgba(37, 43, 58, 0.04);
 }
+
+/* 4. Homepage hero section */
 
 .hero {
     display: flex;
@@ -309,6 +317,8 @@ header nav a:focus-visible,
     font-size: 1.05rem;
 }
 
+/* 5. Homepage sections and category links */
+
 .section {
     max-width: 1200px;
     margin: 30px auto;
@@ -360,6 +370,8 @@ header nav a:focus-visible,
     box-shadow: 0 10px 22px rgba(200, 61, 77, 0.18);
     transform: translateY(-3px);
 }
+
+/* 6. Popular meals and food cards */
 
 .popular-section {
     background-color: #fffaf6;
@@ -471,6 +483,8 @@ header nav a:focus-visible,
     font-weight: bold;
 }
 
+/* 7. About and location sections */
+
 .about-preview,
 .about-page {
     display: flex;
@@ -563,6 +577,8 @@ body:has(.location-modal-toggle:focus-visible) .location-actions label[for="loca
     text-align: center;
 }
 
+/* 8. Menu and category pages */
+
 .page-main {
     max-width: 1200px;
     min-height: 60vh;
@@ -649,7 +665,7 @@ body:has(.location-modal-toggle:focus-visible) .location-actions label[for="loca
     color: var(--muted);
 }
 
-/* Contact page */
+/* 9. Contact page */
 .contact-layout {
     display: grid;
     grid-template-columns: 1fr;
@@ -700,6 +716,8 @@ textarea {
 textarea {
     resize: vertical;
 }
+
+/* 10. CSS-only modals */
 
 .modal {
     position: fixed;
@@ -836,6 +854,8 @@ textarea {
     font-size: 30px;
 }
 
+/* 11. Footer */
+
 footer {
     min-height: 360px;
     padding: 52px 7% 18px;
@@ -875,7 +895,7 @@ footer {
     text-align: center;
 }
 
-/* Tablet layout */
+/* 12. Responsive layout: tablets */
 @media (max-width: 900px) {
     .product-grid {
         grid-template-columns: repeat(2, minmax(0, 1fr));
@@ -911,7 +931,7 @@ footer {
     }
 }
 
-/* Mobile layout */
+/* 13. Responsive layout: mobile */
 @media (max-width: 600px) {
     header {
         padding: 18px 5%;
@@ -1029,7 +1049,7 @@ footer {
     }
 }
 
-/* Katsuni visual system */
+/* 14. Final Katsuni visual refinements */
 body {
     position: relative;
     isolation: isolate;
