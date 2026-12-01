@@ -1004,16 +1004,16 @@ footer {
     }
 }
 
-
-/* Katsuni visual refinement */
+/* Katsuni visual system */
 body {
     position: relative;
     isolation: isolate;
     background-color: var(--cream);
-    background-image: url("../assets/images/backgrounds/BgDesgn2.jpg");
+    background-image: url("../assets/images/backgrounds/katsuni-japanese-wallpaper.svg");
     background-position: center top;
     background-repeat: repeat-y;
     background-size: 100% auto;
+    background-attachment: scroll;
 }
 
 .hero,
@@ -1038,21 +1038,29 @@ footer {
 
 .hero h1 {
     letter-spacing: -0.045em;
-    line-height: 1;
+    line-height: 1.04;
 }
 
 .hero-image::before {
     display: none;
 }
 
-/* Keep the Best Seller label visible on the hero image */
 .image-badge {
     display: flex;
 }
 
 .hero-image img {
     border-radius: 12px;
-    box-shadow: 0 10px 24px rgba(37, 43, 58, 0.12);
+    box-shadow: 0 8px 22px rgba(37, 43, 58, 0.12);
+}
+
+.small-heading {
+    margin-bottom: 10px;
+    color: var(--red);
+    font-size: 0.78rem;
+    font-weight: 600;
+    letter-spacing: 0.03em;
+    text-transform: none;
 }
 
 .section {
@@ -1097,14 +1105,13 @@ footer {
     border-radius: 6px;
     background: var(--red);
     box-shadow: none;
-    transition: background-color 0.18s ease;
+    transition: background-color 0.22s ease-out, color 0.22s ease-out,
+        border-color 0.22s ease-out, box-shadow 0.22s ease-out,
+        transform 0.22s ease-out;
 }
 
-.button:hover,
 .button:active {
-    background: #a92f40;
-    box-shadow: none;
-    transform: none;
+    transform: scale(0.98);
 }
 
 .button-outline,
@@ -1114,41 +1121,28 @@ footer {
     color: var(--navy);
 }
 
-.button-outline:hover,
-.button-secondary:hover {
-    border-color: var(--navy);
-    background: var(--navy);
-    color: var(--white);
-}
-
 .category-list a {
     min-width: 150px;
     border-radius: 6px;
     box-shadow: none;
+    transition: color 0.22s ease-out, background-color 0.22s ease-out,
+        border-color 0.22s ease-out, transform 0.22s ease-out;
 }
 
 .category-list a:hover {
     box-shadow: none;
-    transform: none;
 }
 
 .product-card {
     border: 1px solid rgba(37, 43, 58, 0.1);
     border-radius: 10px;
-    box-shadow: 0 4px 12px rgba(37, 43, 58, 0.05);
-    transition: border-color 0.18s ease;
+    box-shadow: 0 3px 10px rgba(37, 43, 58, 0.05);
+    transition: border-color 0.22s ease-out, box-shadow 0.22s ease-out,
+        transform 0.22s ease-out;
 }
 
-.product-card:hover {
-    border-color: rgba(200, 61, 77, 0.45);
-    box-shadow: 0 4px 12px rgba(37, 43, 58, 0.05);
-    transform: none;
-}
-
-.product-card > img,
-.product-card:hover > img {
-    transition: none;
-    transform: none;
+.product-card > img {
+    transition: transform 0.28s ease-out;
 }
 
 .category-page-nav {
@@ -1163,14 +1157,10 @@ footer {
     border-radius: 6px;
 }
 
-.category-page-nav a:hover {
-    transform: none;
-}
-
 footer {
     min-height: 300px;
     border-top: 1px solid rgba(37, 43, 58, 0.16);
-    background-color: rgba(248, 246, 240, 0.72);
+    background-color: rgba(248, 246, 240, 0.88);
 }
 
 header nav a[aria-current="page"] {
@@ -1181,10 +1171,103 @@ header nav a[aria-current="page"]::after {
     transform: scaleX(1);
 }
 
+a:focus-visible,
+.button:focus-visible,
+.category-list a:focus-visible,
+.category-page-nav a:focus-visible,
+.location-modal-close:focus-visible,
+.location-modal-backdrop:focus-visible {
+    outline: 2px solid var(--red);
+    outline-offset: 4px;
+}
+
+input:focus-visible,
+textarea:focus-visible {
+    border-color: var(--red);
+    outline: 2px solid rgba(200, 61, 77, 0.22);
+    outline-offset: 1px;
+}
+
+::selection {
+    background: rgba(200, 61, 77, 0.2);
+    color: var(--navy);
+}
+
+@media (hover: hover) and (prefers-reduced-motion: no-preference) {
+    header nav a,
+    header nav a::after,
+    footer a {
+        transition: color 0.22s ease-out, opacity 0.22s ease-out,
+            transform 0.22s ease-out;
+    }
+
+    header nav a:hover {
+        color: #f0c7bd;
+    }
+
+    .button:hover {
+        background-color: #a92f40;
+        box-shadow: 0 4px 12px rgba(37, 43, 58, 0.12);
+        transform: translateY(-2px);
+    }
+
+    .button-outline:hover,
+    .button-secondary:hover {
+        border-color: var(--navy);
+        background-color: var(--navy);
+        color: var(--white);
+        transform: translateY(-2px);
+    }
+
+    .category-list a:hover {
+        transform: translateY(-2px);
+    }
+
+    .product-card:hover {
+        border-color: rgba(200, 61, 77, 0.38);
+        box-shadow: 0 7px 16px rgba(37, 43, 58, 0.08);
+        transform: translateY(-2px);
+    }
+
+    .product-card:hover > img {
+        transform: scale(1.02);
+    }
+
+    .category-page-nav a:hover {
+        transform: translateY(-1px);
+    }
+
+    footer a:hover {
+        color: var(--red);
+    }
+}
+
+/* Keep the homepage sections paced as separate scroll destinations */
+@media (min-width: 768px) {
+    main > .hero,
+    main > .section,
+    main > .about-preview {
+        min-height: calc(100vh - 70px);
+        box-sizing: border-box;
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+    }
+
+    main > .hero,
+    main > .about-preview {
+        flex-direction: row;
+    }
+
+    main > .about-preview {
+        align-items: center;
+    }
+}
+
 @media (max-width: 600px) {
     body {
         background-size: auto 100%;
-        background-attachment: scroll;
+        background-position: center top;
     }
 
     .section,
@@ -1201,169 +1284,18 @@ header nav a[aria-current="page"]::after {
 }
 
 @media (prefers-reduced-motion: reduce) {
-    .button,
-    .category-list a,
-    .product-card {
-        transition: none;
-    }
-}
-
-
-/* Katsuni wallpaper and gentle hover feedback */
-body {
-    background-color: var(--cream);
-    background-image: url("../assets/images/backgrounds/katsuni-japanese-wallpaper.svg");
-    background-position: center top;
-    background-repeat: repeat-y;
-    background-size: 100% auto;
-    background-attachment: scroll;
-}
-
-@media (hover: hover) {
-    header nav a:hover {
-        color: #f0c7bd;
+    html {
+        scroll-behavior: auto;
     }
 
-    .button:hover {
-        background-color: #a92f40;
-        box-shadow: 0 5px 14px rgba(37, 43, 58, 0.14);
-        transform: translateY(-2px);
-    }
-
-    .button-outline:hover,
-    .button-secondary:hover {
-        box-shadow: 0 4px 10px rgba(37, 43, 58, 0.1);
-        transform: translateY(-2px);
-    }
-
-    .category-list a {
-        transition: color 0.2s ease, background-color 0.2s ease,
-            border-color 0.2s ease, transform 0.2s ease;
-    }
-
-    .category-list a:hover {
-        transform: translateY(-3px);
-    }
-
-    .product-card {
-        transition: border-color 0.2s ease, box-shadow 0.2s ease,
-            transform 0.2s ease;
-    }
-
-    .product-card:hover {
-        box-shadow: 0 9px 20px rgba(37, 43, 58, 0.1);
-        transform: translateY(-3px);
-    }
-
-    .product-card > img {
-        transition: transform 0.25s ease;
-    }
-
-    .product-card:hover > img {
-        transform: scale(1.025);
-    }
-
-    .category-page-nav a {
-        transition: color 0.2s ease, background-color 0.2s ease,
-            border-color 0.2s ease, transform 0.2s ease;
-    }
-
-    .category-page-nav a:hover {
-        transform: translateY(-2px);
-    }
-
-    footer a {
-        transition: color 0.2s ease;
-    }
-}
-
-@media (max-width: 600px) {
-    body {
-        background-size: auto 100%;
-        background-position: center top;
-    }
-}
-
-@media (prefers-reduced-motion: reduce) {
-    .button,
-    .category-list a,
-    .product-card,
-    .product-card > img,
-    .category-page-nav a,
-    footer a {
-        transition: none;
-    }
-}
-
-
-/* Smooth, restrained interactions */
-@media (hover: hover) and (prefers-reduced-motion: no-preference) {
     header nav a,
     header nav a::after,
     .button,
-    .button-outline,
-    .button-secondary,
     .category-list a,
     .product-card,
     .product-card > img,
     .category-page-nav a,
     footer a {
-        transition-duration: 0.32s;
-        transition-timing-function: cubic-bezier(0.22, 1, 0.36, 1);
-    }
-
-    .button:hover,
-    .button-outline:hover,
-    .button-secondary:hover {
-        transform: translateY(-2px);
-    }
-
-    .product-card:hover {
-        transform: translateY(-3px);
-    }
-
-    .product-card > img {
-        transition-duration: 0.4s;
-    }
-}
-
-/* Native cross-document fade where supported by the browser */
-@view-transition {
-    navigation: auto;
-}
-
-::view-transition-old(root),
-::view-transition-new(root) {
-    animation-duration: 0.38s;
-    animation-timing-function: cubic-bezier(0.22, 1, 0.36, 1);
-}
-
-@media (prefers-reduced-motion: reduce) {
-    ::view-transition-old(root),
-    ::view-transition-new(root) {
-        animation-duration: 0.01ms;
-    }
-}
-
-
-/* Give each homepage section its own viewport space */
-@media (min-width: 768px) {
-    main > .hero,
-    main > .section,
-    main > .about-preview {
-        min-height: calc(100vh - 70px);
-        box-sizing: border-box;
-        display: flex;
-        flex-direction: column;
-        justify-content: center;
-    }
-
-    main > .hero {
-        flex-direction: row;
-    }
-
-    main > .about-preview {
-        flex-direction: row;
-        align-items: center;
+        transition: none;
     }
 }
