@@ -384,17 +384,25 @@ header nav a:focus-visible,
     margin-top: auto;
 }
 
-/* Keep category food-card buttons aligned across each grid row */
+/* Align food-card buttons in All Meals and every category page */
+.category-products {
+    align-items: stretch;
+    grid-auto-rows: 1fr;
+}
+
 .category-products .product-card {
     display: flex;
+    height: 100%;
     flex-direction: column;
 }
 
 .category-products .product-info {
     display: flex;
-    flex: 1;
+    flex: 1 1 auto;
     flex-direction: column;
     align-items: flex-start;
+    box-sizing: border-box;
+    min-height: 250px;
 }
 
 .category-products .product-info .button {
