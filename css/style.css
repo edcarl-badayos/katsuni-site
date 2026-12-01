@@ -1203,3 +1203,90 @@ header nav a[aria-current="page"]::after {
         transition: none;
     }
 }
+
+
+/* Katsuni wallpaper and gentle hover feedback */
+body {
+    background-color: var(--cream);
+    background-image: url("../assets/images/backgrounds/katsuni-japanese-wallpaper.webp");
+    background-position: center top;
+    background-repeat: repeat-y;
+    background-size: 100% auto;
+    background-attachment: scroll;
+}
+
+@media (hover: hover) {
+    header nav a:hover {
+        color: #f0c7bd;
+    }
+
+    .button:hover {
+        background-color: #a92f40;
+        box-shadow: 0 5px 14px rgba(37, 43, 58, 0.14);
+        transform: translateY(-2px);
+    }
+
+    .button-outline:hover,
+    .button-secondary:hover {
+        box-shadow: 0 4px 10px rgba(37, 43, 58, 0.1);
+        transform: translateY(-2px);
+    }
+
+    .category-list a {
+        transition: color 0.2s ease, background-color 0.2s ease,
+            border-color 0.2s ease, transform 0.2s ease;
+    }
+
+    .category-list a:hover {
+        transform: translateY(-3px);
+    }
+
+    .product-card {
+        transition: border-color 0.2s ease, box-shadow 0.2s ease,
+            transform 0.2s ease;
+    }
+
+    .product-card:hover {
+        box-shadow: 0 9px 20px rgba(37, 43, 58, 0.1);
+        transform: translateY(-3px);
+    }
+
+    .product-card > img {
+        transition: transform 0.25s ease;
+    }
+
+    .product-card:hover > img {
+        transform: scale(1.025);
+    }
+
+    .category-page-nav a {
+        transition: color 0.2s ease, background-color 0.2s ease,
+            border-color 0.2s ease, transform 0.2s ease;
+    }
+
+    .category-page-nav a:hover {
+        transform: translateY(-2px);
+    }
+
+    footer a {
+        transition: color 0.2s ease;
+    }
+}
+
+@media (max-width: 600px) {
+    body {
+        background-size: auto 100%;
+        background-position: center top;
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .button,
+    .category-list a,
+    .product-card,
+    .product-card > img,
+    .category-page-nav a,
+    footer a {
+        transition: none;
+    }
+}
