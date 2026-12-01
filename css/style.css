@@ -1041,9 +1041,13 @@ footer {
     line-height: 1;
 }
 
-.hero-image::before,
-.image-badge {
+.hero-image::before {
     display: none;
+}
+
+/* Keep the Best Seller label visible on the hero image */
+.image-badge {
+    display: flex;
 }
 
 .hero-image img {
