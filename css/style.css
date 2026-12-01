@@ -1032,10 +1032,6 @@ footer {
 }
 
 @media (prefers-reduced-motion: reduce) {
-    html {
-        scroll-behavior: auto;
-    }
-
     header nav a,
     header nav a::after,
     .button,
