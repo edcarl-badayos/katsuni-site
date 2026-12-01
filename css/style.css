@@ -1340,3 +1340,26 @@ body {
         animation-duration: 0.01ms;
     }
 }
+
+
+/* Give each homepage section its own viewport space */
+@media (min-width: 768px) {
+    main > .hero,
+    main > .section,
+    main > .about-preview {
+        min-height: calc(100vh - 70px);
+        box-sizing: border-box;
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+    }
+
+    main > .hero {
+        flex-direction: row;
+    }
+
+    main > .about-preview {
+        flex-direction: row;
+        align-items: center;
+    }
+}
