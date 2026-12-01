@@ -384,6 +384,23 @@ header nav a:focus-visible,
     margin-top: auto;
 }
 
+/* Keep category food-card buttons aligned across each grid row */
+.category-products .product-card {
+    display: flex;
+    flex-direction: column;
+}
+
+.category-products .product-info {
+    display: flex;
+    flex: 1;
+    flex-direction: column;
+    align-items: flex-start;
+}
+
+.category-products .product-info .button {
+    margin-top: auto;
+}
+
 .product-grid {
     display: grid;
     grid-template-columns: repeat(4, minmax(0, 1fr));
