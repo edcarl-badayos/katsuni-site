@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1440 900">
+<defs>
+  <pattern id="waves" width="116" height="58" patternUnits="userSpaceOnUse">
+    <path d="M-58 58a58 58 0 0 1 116 0M0 58a58 58 0 0 1 116 0" fill="none" stroke="#b99b78" stroke-opacity=".13" stroke-width="2"/>
+    <path d="M-29 58a29 29 0 0 1 58 0M29 58a29 29 0 0 1 58 0" fill="none" stroke="#b99b78" stroke-opacity=".09" stroke-width="1.5"/>
+  </pattern>
+  <g id="blossom" fill="#b94748" fill-opacity=".72" stroke="#923a3d" stroke-opacity=".45" stroke-width="1">
+    <ellipse cx="0" cy="-13" rx="7" ry="12"/>
+    <ellipse cx="12" cy="-4" rx="7" ry="12" transform="rotate(72 12 -4)"/>
+    <ellipse cx="8" cy="11" rx="7" ry="12" transform="rotate(144 8 11)"/>
+    <ellipse cx="-8" cy="11" rx="7" ry="12" transform="rotate(216 -8 11)"/>
+    <ellipse cx="-12" cy="-4" rx="7" ry="12" transform="rotate(288 -12 -4)"/>
+    <circle r="3" fill="#e7c78f" stroke="none"/>
+  </g>
+  <g id="branch" fill="none" stroke="#26364a" stroke-width="5" stroke-linecap="round" stroke-opacity=".82">
+    <path d="M0 0C70 35 110 80 175 135S260 185 320 205"/>
+    <path d="M78 48l-10-36M130 87l22-36M192 143l-4-42M245 178l32-29"/>
+    <path d="M48 29l-30 10M104 69l-31 4M166 120l-29 16M222 164l-28 28"/>
+  </g>
+</defs>
+<rect width="1440" height="900" fill="#f8f3e9"/>
+<rect width="1440" height="900" fill="url(#waves)"/>
+<g opacity=".55" fill="none" stroke="#c4a47c" stroke-width="3">
+  <path d="M0 260h90q22 0 22 18t-22 18H0M0 282h58q18 0 18 14t-18 14H0" />
+  <path d="M1440 620h-90q-22 0-22-18t22-18h90M1440 598h-58q-18 0-18-14t18-14h58"/>
+</g>
+<g transform="translate(-15 -12) scale(.94)">
+  <use href="#branch"/>
+  <use href="#blossom" transform="translate(68 47) scale(1.2)"/>
+  <use href="#blossom" transform="translate(142 91) scale(.92)"/>
+  <use href="#blossom" transform="translate(235 166) scale(.8)"/>
+  <use href="#blossom" transform="translate(18 142) scale(.78)"/>
+</g>
+<g transform="translate(1450 10) scale(-.88 .88)">
+  <use href="#branch"/>
+  <use href="#blossom" transform="translate(68 47) scale(1.05)"/>
+  <use href="#blossom" transform="translate(142 91) scale(.82)"/>
+  <use href="#blossom" transform="translate(235 166) scale(.72)"/>
+</g>
+<g transform="translate(-10 690) scale(.72 .72)">
+  <use href="#branch"/>
+  <use href="#blossom" transform="translate(68 47) scale(1.05)"/>
+  <use href="#blossom" transform="translate(142 91) scale(.82)"/>
+  <use href="#blossom" transform="translate(235 166) scale(.72)"/>
+</g>
+<g transform="translate(1450 690) scale(-.72 .72)">
+  <use href="#branch"/>
+  <use href="#blossom" transform="translate(68 47) scale(1.05)"/>
+  <use href="#blossom" transform="translate(142 91) scale(.82)"/>
+  <use href="#blossom" transform="translate(235 166) scale(.72)"/>
+</g>
+</svg>
